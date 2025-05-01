@@ -1,0 +1,3 @@
+- Language: C++, Bash
+- Concepts: Distributed Systems, Networking
+- Developement Tool: CMake
